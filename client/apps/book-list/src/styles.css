@@ -1,1 +1,34 @@
-/* You can add global styles to this file, and also import other style files */
+Angular Material Theme
+@import '@angular/material/theming';
+
+/* Include the common styles for Angular Material. We include this here so that you only
+   have to load a single css file for Angular Material in your app. */
+@include mat.core();
+
+/* Define the theme object. */
+$book-list-primary: mat.define-palette(mat.$indigo-palette);
+$book-list-accent: mat.define-palette(mat.$pink-palette, A200, A100, A400);
+$book-list-warn: mat.define-palette(mat.$red-palette);
+
+$book-list-theme: mat.define-light-theme((
+  color: (
+    primary: $book-list-primary,
+    accent: $book-list-accent,
+    warn: $book-list-warn,
+  ),
+  typography: mat.define-typography-config(),
+  density: 0,
+));
+
+/* Include theme styles for core and each component used in your app. */
+@include mat.all-component-themes($book-list-theme);
+
+html,
+body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: Roboto, "Helvetica Neue", sans-serif;
+}
