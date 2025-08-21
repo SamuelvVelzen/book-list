@@ -29,7 +29,7 @@
       "path": "./tsconfig.spec.json"
     },
     {
-      "path": "apps/book-list/tsconfig.server.json"
+      "path": "tsconfig.server.json"
     }
   ],
   "ts-node": {
