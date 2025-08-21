@@ -1,0 +1,42 @@
+{
+  "name": "book-list",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/book-list/src",
+  "tags": [],
+  "targets": {
+    "extract-i18n": {
+      "executor": "@angular-devkit/build-angular:extract-i18n",
+      "options": {
+        "buildTarget": "book-list:build"
+      }
+    },
+    "lint": {
+      "executor": "@nx/eslint:lint"
+    },
+    "serve-static": {
+      "continuous": true,
+      "executor": "@nx/web:file-server",
+      "options": {
+        "buildTarget": "book-list:build",
+        "spa": true
+      }
+    },
+    "serve-ssr": {
+      "continuous": true,
+      "executor": "@angular-devkit/build-angular:ssr-dev-server",
+      "configurations": {
+        "development": {
+          "browserTarget": "book-list:build:development",
+          "serverTarget": "book-list:server:development"
+        },
+        "production": {
+          "browserTarget": "book-list:build:production",
+          "serverTarget": "book-list:server:production"
+        }
+      },
+      "defaultConfiguration": "development"
+    }
+  }
+}
