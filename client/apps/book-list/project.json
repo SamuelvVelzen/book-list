@@ -2,7 +2,7 @@
   "name": "book-list",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
   "projectType": "application",
-  "prefix": "app",
+  "prefix": "bli",
   "sourceRoot": "apps/book-list/src",
   "tags": [],
   "targets": {
