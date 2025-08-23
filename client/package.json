@@ -2,7 +2,9 @@
   "name": "@client/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "start": "nx serve book-list"
+  },
   "private": true,
   "dependencies": {
     "@angular/cdk": "~20.2.0",
